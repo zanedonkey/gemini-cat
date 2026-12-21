@@ -1,14 +1,24 @@
-# Gemini Cat — Antigravity Animated Theme Plugin
+# Gemini Cat · Google Antigravity
 
-A faithful storybook watercolor & starry-night animated UI theme plugin for **Google Antigravity**, available in paired **Dark** (Midnight Starry Sky) and **Light** (Snowy Pastel Watercolor) modes under the `Gemini Cat` preset.
+Original work by [@eliza_huang](https://x.com/eliza_huang) · Unofficial fan recreation · [中文](README.md)
 
-Original work by [@eliza_huang](https://x.com/eliza_huang). Unofficial fan recreation.
+[<img src="./download-en.png" width="326" alt="Download Gemini Cat v1.2.3 ZIP">](https://github.com/zanedonkey/gemini-cat/releases/download/v1.2.3/gemini-cat-theme-plugin.zip)
+
+[Direct download](https://github.com/zanedonkey/gemini-cat/releases/download/v1.2.3/gemini-cat-theme-plugin.zip) · One ZIP includes both themes.
+
+![Dark starry sky and light snowy watercolor chat previews](./gemini-cat-preview.jpg)
+
+## Install in three steps
+
+1. Download [gemini-cat-theme-plugin.zip](https://github.com/zanedonkey/gemini-cat/releases/download/v1.2.3/gemini-cat-theme-plugin.zip). Choose this file under **Assets** if you use the release page.
+2. Extract the entire `gemini-cat` folder into `~/.gemini/config/plugins/`. On Windows, paste `%USERPROFILE%\.gemini\config\plugins\` into File Explorer. Check that `gemini-cat/plugin.json` sits directly inside the plugins folder.
+3. Open **Customizations → Plugins → Gemini Cat** in Antigravity and click **Apply**. Switch presets under **Settings → Appearance → Preset**.
 
 ## v1.2.3
 
 On narrow panes, pine branches and lights now fade into the background on Home and Chat in both themes. The cat keeps its original position and animation. Older messages may still overlap the cat when scrolling.
 
-[Download the theme](./gemini-cat-theme-plugin.zip) · [Source archive](./Gemini-Cat-source.zip)
+[Developer source archive](./Gemini-Cat-source.zip)
 
 ## Highlights
 
@@ -21,9 +31,3 @@ On narrow panes, pine branches and lights now fade into the background on Home a
   - Layered chibi **Gemini Cat** with a 24-second cycle of resting, running, jumping and typing, independent idle tail and floating rainbow buddy — anchored cleanly above the composer in Chat view with zero stretching across window sizes.
   - Full `@media (prefers-reduced-motion: reduce)` accessibility support.
 - **WCAG AA Accessible Palette & Prism Syntax Highlighting**: Every foreground, link, status badge, primary button, and code token is tuned for clear readability over both background and card surfaces.
-
-## Installation & Usage
-
-1. Extract the `gemini-cat` folder into `~/.gemini/config/plugins/gemini-cat` (on Windows: `%USERPROFILE%\.gemini\config\plugins\gemini-cat`).
-2. Open **Customizations > Plugins > Gemini Cat** in Antigravity and click **Apply** on the **Gemini Cat** theme card (Dark or Light).
-3. Switch modes or revert to `Default` anytime under **Settings > Appearance > Preset**.
