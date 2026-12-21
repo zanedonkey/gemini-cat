@@ -4,7 +4,11 @@
 
 深色星空和浅色雪境两套配色。哈基米会在输入框上方跑跳、停留和打字，彩虹星星跟随移动。支持系统减少动态效果设置。
 
-## 安装 v1.2.0
+## v1.2.3 更新
+
+深浅主题的首页和聊天页会根据窗口宽度淡化两侧松枝与灯光，修复窄窗口下的垂直切边。哈基米保留原来的位置和动作。向上滚动长消息时，部分文字仍可能与哈基米重叠。
+
+## 安装 v1.2.3
 
 1. 下载 [主题安装包](./gemini-cat-theme-plugin.zip)，将其中的整个 `gemini-cat` 文件夹解压到 `~/.gemini/config/plugins/`。
 2. Windows 下确认文件位于 `%USERPROFILE%\.gemini\config\plugins\gemini-cat\plugin.json`。

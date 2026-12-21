@@ -4,6 +4,12 @@ A faithful storybook watercolor & starry-night animated UI theme plugin for **Go
 
 Original work by [@eliza_huang](https://x.com/eliza_huang). Unofficial fan recreation.
 
+## v1.2.3
+
+On narrow panes, pine branches and lights now fade into the background on Home and Chat in both themes. The cat keeps its original position and animation. Older messages may still overlap the cat when scrolling.
+
+[Download the theme](./gemini-cat-theme-plugin.zip) · [Source archive](./Gemini-Cat-source.zip)
+
 ## Highlights
 
 - **Paired Dark & Light Modes**:
