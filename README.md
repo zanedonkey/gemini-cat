@@ -12,10 +12,11 @@
 
 ## 开发
 
-使用 Python 3 标准库，在仓库根目录运行以下命令。
+下载并解压 [完整源码](./Gemini-Cat-source.zip)，进入 `gemini-cat-project` 目录。使用 Python 3 标准库，在仓库根目录运行以下命令。
 
 - `python dev/build_theme.py` 检查配色对比度、XML 和文件大小，生成插件目录及 ZIP。
 - `python dev/build_theme.py --install` 同时更新当前用户的全局插件目录。
 - `python dev/preview_server.py` 启动本地预览，访问 [深色](http://127.0.0.1:18765/dark-chat-full) 或 [浅色](http://127.0.0.1:18765/light-chat-full) 对话页。按 Ctrl+C 关闭。
 
-分层素材和动画数据位于 `dev/layers/`。详见 [英文说明](gemini-cat/README.md)。
+分层素材和动画数据位于 `dev/layers/`。详见 [英文说明](README.en.md)。
+
